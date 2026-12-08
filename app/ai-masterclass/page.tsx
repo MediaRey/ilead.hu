@@ -98,7 +98,7 @@ export default function AIMasterclassPage() {
         program="masterclass"
         title="Tudjon meg többet a masterclassról!"
         heading="Minden részlet egy helyen"
-        description="Töltse le a masterclass programleírását, és ismerje meg a két nap felépítését, várható eredményeit és az oktatót. Kérdése van? Írjon nekünk, és munkatársunk hamarosan felveszi Önnel a kapcsolatot."
+        description="Töltse le a masterclass programleírását, és ismerje meg a két nap felépítését, várható eredményeit és az előadót. Kérdése van? Írjon nekünk, és munkatársunk hamarosan felveszi Önnel a kapcsolatot."
         buttonLabel="Töltse le a programleírást"
         previewSrc="/masterclass/preview.png"
         previewAlt="My Winning Strategy with AI masterclass programleírás"

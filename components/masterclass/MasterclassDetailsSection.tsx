@@ -52,7 +52,7 @@ export default function MasterclassDetailsSection() {
 
         {/* Right - lecturer */}
         <div>
-          <h2 className="text-3xl font-bold text-orange mb-4">Az oktató</h2>
+          <h2 className="text-3xl font-bold text-orange mb-4">Az előadó</h2>
           <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-8">
             <div className="flex items-center gap-5 mb-6">
               <div className="relative w-24 h-24 rounded-full overflow-hidden flex-shrink-0 bg-gray-200">
